@@ -1,5 +1,6 @@
 streamlit
 numpy
 scipy
+bg-atlasapi
+plotly
 brainrender
-vedo
